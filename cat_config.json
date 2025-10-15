@@ -1,0 +1,31 @@
+{
+    "wideZ": 0.0,
+    "deepZ": 0.0,
+
+    "photo_cat_waves": "data/example_catalog_v1.parquet",
+
+    "write_out_excluded": true,
+
+    "ssvy_len_wide" : 50.0,
+    "ssvy_len_deep" : 15.0,
+
+    "excludedir":      "data/exclude_catalogs/",
+    "exclude_desi":  "survey1_wide_match.csv",
+    "exclude_desiddf": "survey1_deep_match.csv",
+
+    "exclude_waves":     "data/exclude_catalogs/survey2_wide_selection.csv",
+    "exclude_waves_ddf": "data/exclude_catalogs/survey2_deep_selection.csv",
+
+    "exclude_wzspec": true,
+    "min_NQ_wzspec": 3,
+
+    "exclude_other_4most": true,
+    "exclude_S5":  "survey3_wide_match.fits",
+    "exclude_S8":  "survey4_wide_match.fits",
+    "exclude_S18": "survey5_wide_match.fits",
+
+    "exclude_S5_deep":  "survey3_deep_match.fits",
+    "exclude_S8_deep":  "survey4_deep_match.fits",
+    "exclude_S18_deep": "survey5_deep_match.fits",
+
+}
